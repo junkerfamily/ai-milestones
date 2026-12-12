@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wait, AI did what?</title>
+<meta name="description" content="The moments that made people gasp, from 1950 to today. What AI actually did, why it mattered, and the catch.">
+<meta property="og:title" content="Wait, AI did what?">
+<meta property="og:description" content="The moments that made people gasp, from 1950 to today, with the catch included.">
+<meta name="theme-color" content="#e9b04f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e9b04f'/%3E%3Cpath d='M16 0v32M0 16h32' stroke='%2317130f' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%2317130f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#timeline">Skip to the milestones</a>
+<header class="hero band" id="top">
+  <nav aria-label="Page"><a href="#timeline">Milestones</a><a href="#week">The speed</a><a href="#eliza">Try 1966</a><a href="#quiz">Guess the year</a></nav>
+  <div class="hero-grid">
+    <div class="hero-text">
+      <h1>Wait, AI did what?</h1>
+      <p class="lead">Seoul, March 2016. A computer is playing black against one of the greatest Go players who ever lived. It is about to make a move that commentators take for a mistake.</p>
+      <div id="say" aria-live="polite"><p class="ask">Black to play. Tap the board where you would go.</p></div>
+      <div class="row"><button id="reveal" class="btn">Show me the move</button><a class="btn ghost" href="#timeline">See all the milestones</a></div>
+    </div>
+    <svg id="board" viewBox="0 0 400 412" role="img" aria-label="Go board from AlphaGo against Lee Sedol, game two, after 36 moves"></svg>
+  </div>
+</header>
+
+<main>
+<section class="band intro" id="timeline">
+  <h2>The moments that made people gasp</h2>
+  <p class="lead">Each one shows what was normal before and what changed after. Each one also has a catch, because the true story is impressive enough.</p>
+  <div class="chips" id="chips" role="group" aria-label="Filter milestones"></div>
+  <p class="key"><span class="stone"></span> A leap forward <span class="stone red"></span> A leap that is also a warning</p>
+</section>
+<div id="eras"></div>
+
+<section class="band week" id="week">
+  <div class="two">
+    <div>
+      <h2>How big a job can you hand it?</h2>
+      <p class="lead">Imagine software jobs, measured by how long they take a skilled person. This is the length of job each AI gets right about half the time.</p>
+      <label for="model">Slide through time</label>
+      <input type="range" id="model" min="0" max="5" value="0" step="1">
+      <div id="job" aria-live="polite"></div>
+    </div>
+    <figure><div id="cal" role="img" aria-label="A 40-hour working week"></div><figcaption>One 40-hour working week. Each small block is 15 minutes.</figcaption></figure>
+  </div>
+  <p class="fine">Measured by METR, an independent research group, which calls its latest figures “quite speculative”. The newest result uses a harder set of tests, so compare it loosely with the others. Sources: <a href="https://metr.org/blog/2026-01-29-time-horizon-1-1/">January 2026</a>, <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">November 2026</a>.</p>
+</section>
+
+<section class="band eliza" id="eliza">
+  <div class="two">
+    <div>
+      <h2>Talk to a chatbot from 1966</h2>
+      <p class="lead">This is a small recreation of ELIZA, the program people poured their hearts out to. It follows a handful of rules and understands nothing.</p>
+      <p>Tell it something about your day. Then remember that when you ask a modern AI the same thing, you are looking at the same idea 60 years on. Nothing you type leaves this page.</p>
+    </div>
+    <div class="tty"><div id="log" role="log"></div><form id="chat"><label class="vh" for="line">Your message</label><input id="line" autocomplete="off" maxlength="160" placeholder="I feel tired today"><button class="btn">Send</button></form></div>
+  </div>
+</section>
+
+<section class="band quiz" id="quiz">
+  <h2>Guess the year</h2>
+  <p class="lead">Five milestones. Most people are surprised by how long ago some happened, and how recent the rest are.</p>
+  <div id="q"></div>
+</section>
+
+<section class="band real">
+  <h2>Three things to keep in mind</h2>
+  <div class="three">
+    <div><h3>It still makes things up</h3><p>AI can be brilliant at one question and confidently wrong on the next. Check anything that matters.</p></div>
+    <div><h3>A test is not a job</h3><p>Passing an exam doesn’t make a lawyer. Many records here were set in controlled conditions, with clean questions and known answers.</p></div>
+    <div><h3>Look at who’s counting</h3><p>Many of these results were announced by the companies selling the technology. Every milestone links to its source, so you can see who measured what.</p></div>
+  </div>
+</section>
+</main>
+<footer class="band">
+  <p>Written in December 2026, with a source linked on every milestone. This is a selection, and a different author would have made a different one.</p>
+  <p>Built with Claude, an AI made by Anthropic, which is one of the companies featured here.</p>
+  <p><a href="#top">Back to the top</a></p>
+</footer>
+<noscript><p class="band">This page needs JavaScript to show the milestones.</p></noscript>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>
